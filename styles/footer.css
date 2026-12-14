@@ -306,3 +306,9 @@ footer {
 @media (max-width: 767px) {
     [data-footer-calendar-link][data-footer-calendar-link] { font-size: 13px; }
 }
+
+
+/* 우측 하단 예약하기 · 상담하기(js/trip-float-buttons.js)가 있으면 맨 위로 버튼을 그 위로 올린다 */
+html[data-trip-float] .top-button {
+    bottom: var(--trip-float-offset) !important;
+}
